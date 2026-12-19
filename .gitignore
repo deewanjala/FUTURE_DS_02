@@ -1,0 +1,32 @@
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook temporary files
+.ipynb_checkpoints/
+
+# Local editor settings
+.vscode/
+.idea/
+
+# Raw and processed datasets
+# Dataset files are excluded; data/README.md remains tracked.
+data/raw/*.csv
+data/processed/*.csv
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary and backup files
+*.tmp
+*.bak
+*.log
+
